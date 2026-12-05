@@ -42,7 +42,8 @@ https://qiao228329.github.io/shiguang-privacy-lost-found/
 .
 ├── index.html          # 完整代码 + 最终演示（Demo）
 ├── README.md           # 项目说明
-└── 项目报告.md          # 课程项目报告（含 GitHub 仓库链接）
+├── 项目报告.docx        # 课程项目报告（Word 版，含 GitHub 链接与在线演示地址）
+└── 项目报告.md          # 课程项目报告（Markdown 版）
 ```
 
 ## 演示步骤
