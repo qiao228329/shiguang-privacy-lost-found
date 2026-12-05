@@ -2,8 +2,10 @@
 
 > 深度学习课程实验项目 —— 一个「拾获者上传不公开、失主查找才可见」的隐私保护失物招领原型。
 
-**在线演示（Demo）**：直接打开仓库中的 [`index.html`](index.html) 即可运行，无需安装任何环境。
-也可通过 GitHub Pages 访问：https://qiao228329.github.io/shiguang-privacy-lost-found/
+**在线演示（Demo，已上线可直接点开）**：
+https://qiao228329.github.io/shiguang-privacy-lost-found/
+
+也可以下载仓库中的 [`index.html`](index.html) 到本地，双击即可运行，无需安装任何环境。
 
 ## 核心设计
 
